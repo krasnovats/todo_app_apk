@@ -171,3 +171,27 @@
         @apply translate-x-5;
     }
 }
+
+@utility ios-toast {
+    @apply flex w-full items-center gap-3 rounded-ios-field border border-ios-separator bg-white/90 px-4 py-3 font-sans text-ios-sub text-ios-label shadow-lg backdrop-blur-md;
+}
+
+@utility ios-toast-title {
+    @apply font-medium text-ios-label;
+}
+
+@utility ios-toast-description {
+    @apply text-ios-foot text-ios-secondary;
+}
+
+@utility ios-toast-success {
+    @apply [&_[data-icon]]:text-ios-green;
+}
+
+@utility ios-toast-error {
+    @apply [&_[data-icon]]:text-ios-red;
+}
+
+@utility ios-toast-info {
+    @apply [&_[data-icon]]:text-ios-blue;
+}

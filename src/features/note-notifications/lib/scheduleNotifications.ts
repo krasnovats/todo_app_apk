@@ -28,6 +28,7 @@ export async function syncNoteNotifications(notes: Notes[]): Promise<void> {
             id: toAndroidIntId(item.id),
             title: "Напоминание",
             body: item.note,
+            smallIcon: "ic_stat_reminder", // <-- Вот здесь передаётся имя файла без .png
             schedule: { at: item.date as Date, allowWhileIdle: true },
         }));
 

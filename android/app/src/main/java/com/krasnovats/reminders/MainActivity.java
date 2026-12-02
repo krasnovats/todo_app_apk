@@ -1,4 +1,4 @@
-package com.example.app;
+package com.krasnovats.reminders;
 
 import com.getcapacitor.BridgeActivity;
 
